@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-29",
+  "title": "Laat de voorspelling je plicht niet kiezen",
+  "theme": "Vooruitzicht en verantwoordelijkheid",
+  "thinkerId": "epictetus",
+  "passage": "Vraag niet aan een waarzegger of je een vriend in gevaar moet bijstaan; onderzoek met je verstand wat juist is.",
+  "attribution": "Epictetus, Enchiridion 32 · eigen Nederlandse parafrase; opgetekend door Arrianus",
+  "source": {
+    "label": "Epictetus, Enchiridion 32 (Grieks en Engelse vertaling)",
+    "url": "https://adfonteslibrary.org/work-epictetus-enchiridion"
+  },
+  "facts": [
+    "Epictetus werd in de jaren 50 n.Chr. in Hierapolis geboren en gaf later les in Nicopolis tot zijn dood rond 135 n.Chr.",
+    "Zijn leerling Arrianus stelde het Enchiridion samen als korte weergave van zijn onderwijs.",
+    "In hoofdstuk 32 bespreekt hij de antieke praktijk van waarzeggerij en het voorbeeld van een vriend of vaderland dat gevaar loopt.",
+    "Zijn punt is dat een voorteken over de afloop de vraag of je iemand behoort bij te staan niet voor je kan beantwoorden."
+  ],
+  "theory": "Bij Epictetus ligt morele waarde in het redelijke gebruik van je keuzevermogen: onderzoek wat rechtvaardig is en hoe je veilig en passend kunt handelen. Een voorspelde uitkomst is informatie over omstandigheden, geen automatisch moreel oordeel. Het antieke orakel hoort bij zijn religieuze wereldbeeld; een moderne prognose berust op andere methoden en kan nuttig zijn voor planning. De passage vraagt niet om roekeloosheid of het negeren van echte risico's.",
+  "connections": [
+    "Prohairesis: kiezen",
+    "Passend handelen",
+    "Rechtvaardigheid",
+    "Uitkomst en morele waarde"
+  ],
+  "diagram": [
+    "Voorspelling: wat kan gebeuren?",
+    "Plicht: wie heeft hulp nodig?",
+    "Risico: wat is veilig haalbaar?",
+    "Kies een passende stap"
+  ],
+  "concepts": [
+    {
+      "term": "Voorspelling",
+      "meaning": "Een uitspraak over een mogelijke afloop",
+      "example": "Het project lijkt weinig kans te maken."
+    },
+    {
+      "term": "Plicht",
+      "meaning": "Wat je in deze relatie of rol redelijkerwijs behoort te doen",
+      "example": "Je helpt een collega een fout eerlijk te melden."
+    },
+    {
+      "term": "Passend handelen",
+      "meaning": "Een goede stap kiezen met oog voor risico en draagkracht",
+      "example": "Je steunt de collega en bereidt het gesprek zorgvuldig voor."
+    }
+  ],
+  "modernExample": {
+    "situation": "Een planningstool schat de kans klein dat een bezwaar wordt gehonoreerd. Je hebt beloofd een collega te helpen een fout eerlijk te melden.",
+    "automatic": "Je haakt af: het levert toch niets op.",
+    "stoic": "Je gebruikt de inschatting om het gesprek voor te bereiden, maar helpt de collega de fout eerlijk en veilig te melden."
+  },
+  "explain": "Epictetus zegt in Enchiridion 32 dat je een orakel niet moet laten bepalen of je een vriend bijstaat wanneer dat juist is. Het orakel kan hoogstens iets over de verwachte afloop zeggen. Voor ons is een planningstool geen orakel: haar inschatting kan nuttig zijn. Toch blijft de morele vraag apart: wat is eerlijk, haalbaar en veilig om nu te doen?",
+  "exercise": "Merk vandaag één onzekere uitkomst op. Schrijf twee regels: wat voorspelt men, en welke kleine goede stap blijft passend?",
+  "reflection": "Wanneer liet ik een verwachte mislukking beslissen of ik iemand zou helpen?",
+  "remember": "Een voorspelling beschrijft kansen; mijn keuze vraagt ook om waarden.",
+  "knowledgeAnchor": {
+    "name": "Epictetus, Enchiridion 32",
+    "concept": "Afloop onderscheiden van plicht",
+    "sentence": "Gebruik een prognose om te plannen, niet om je plicht te ontwijken."
+  }
+}
