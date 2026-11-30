@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-30",
+  "title": "Schrap de ruis, houd de zorg",
+  "theme": "Noodzakelijk handelen boven drukte",
+  "thinkerId": "marcus",
+  "passage": "Doe niet alleen minder; doe wat nodig is voor een redelijk en sociaal mens. Laat overbodige daden en gedachten los.",
+  "attribution": "Marcus Aurelius, Meditaties 4.24 · eigen Nederlandse parafrase",
+  "source": {
+    "label": "Marcus Aurelius, Meditaties 4.24 (Grieks en vertaling)",
+    "url": "https://marcusaurelius-meditations.org/en/chapters/book-04/24/"
+  },
+  "facts": [
+    "Marcus Aurelius leefde van 121 tot 180 n.Chr. en was vanaf 161 Romeins keizer.",
+    "Hij schreef de Meditaties in het Grieks als herinneringen voor zijn eigen morele oefening.",
+    "In 4.24 neemt hij een advies om weinig te doen over, maar verschuift de maatstaf naar wat noodzakelijk is voor een sociaal wezen.",
+    "Hij noemt niet alleen overbodige handelingen, maar ook overbodige gedachten die zulke handelingen aanjagen."
+  ],
+  "theory": "Dit is stoïcijnse ethiek van passend handelen: de vraag is niet hoeveel je van je lijst afkrijgt, maar of je verstand en zorg voor anderen je keuzes sturen. Rust kan volgen uit goed én minder handelen. Wat noodzakelijk is, hangt van rol en situatie af; Marcus geeft geen vaste regel om alle verplichtingen te schrappen. Zijn openingsadvies om weinig te doen en zijn eigen correctie worden soms tot één simpel minimalistisch motto verkort.",
+  "connections": [
+    "Passend handelen",
+    "Redelijke en sociale natuur",
+    "Aandacht voor indrukken",
+    "Rust door goede keuzes"
+  ],
+  "diagram": [
+    "Drukte en losse gedachten",
+    "Wat is werkelijk nodig?",
+    "Wie raakt mijn keuze?",
+    "Doe dat; laat één ruisactie weg"
+  ],
+  "concepts": [
+    {
+      "term": "Noodzakelijk",
+      "meaning": "Wat deze situatie redelijkerwijs van je vraagt",
+      "example": "Je belt de collega die op een besluit wacht."
+    },
+    {
+      "term": "Ruisactie",
+      "meaning": "Een handeling zonder duidelijk nut of passende reden",
+      "example": "Je controleert voor de vierde keer dezelfde chat."
+    },
+    {
+      "term": "Sociale natuur",
+      "meaning": "Het stoïcijnse idee dat goed handelen ook anderen dient",
+      "example": "Je houdt tijd vrij voor een zorgvuldige overdracht."
+    }
+  ],
+  "modernExample": {
+    "situation": "Je agenda staat vol korte updates en losse verzoeken, terwijl een collega vandaag een overdracht nodig heeft.",
+    "automatic": "Je werkt de makkelijkste meldingen weg om een lege inbox te zien.",
+    "stoic": "Je maakt eerst de overdracht zorgvuldig af en schrapt of bundelt één update die niets toevoegt."
+  },
+  "explain": "Marcus Aurelius schrijft in Meditaties 4.24 dat weinig doen niet op zichzelf het doel is. Beter is doen wat je rede als sociaal mens nodig acht, en het overbodige weglaten. Hij denkt ook aan gedachten die onnodige acties voortbrengen. Voor een volle werkdag betekent dit: bepaal welke handeling iemand werkelijk helpt, doe die eerst en laat één stukje ruis los.",
+  "exercise": "Kies vandaag één taak die iemand werkelijk helpt. Doe die vóór één controle, update of bericht dat kan wachten.",
+  "reflection": "Welke drukte hield ik vandaag in stand terwijl een noodzakelijke handeling bleef liggen?",
+  "remember": "Minder wordt pas beter als het nodige blijft.",
+  "knowledgeAnchor": {
+    "name": "Marcus Aurelius, Meditaties 4.24",
+    "concept": "Noodzakelijk en sociaal handelen",
+    "sentence": "Schrap de ruis; doe wat de situatie vraagt."
+  }
+}
