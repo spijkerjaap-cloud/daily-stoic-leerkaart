@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-03",
+  "title": "Wat kost het ná de kassa?",
+  "theme": "Spullen toetsen op gebruik en onderhoud",
+  "thinkerId": "musonius",
+  "passage": "Beoordeel een voorwerp op drie dingen: hoe je het krijgt, gebruikt en bewaart.",
+  "attribution": "Musonius Rufus, Les 20 (Over huisraad) · eigen Nederlandse parafrase; onderwijs door anderen overgeleverd",
+  "source": {
+    "label": "Musonius Rufus, Les 20 — On Furnishings",
+    "url": "https://www.stoicsource.com/rufus/lectures/XX/"
+  },
+  "facts": [
+    "Musonius Rufus werd vóór 30 n.Chr. geboren in Volsinii, in het huidige Italië.",
+    "Hij onderwees stoïcijnse filosofie in Rome; keizer Nero verbande hem in 65 n.Chr. naar het eiland Gyaros.",
+    "Zijn lessen zijn door anderen overgeleverd; er is geen eigen boek van hem bewaard.",
+    "In Les 20 vergelijkt hij kostbare bedden en bekers met eenvoudige gebruiksvoorwerpen. Hij toetst huisraad op verkrijgen, gebruiken en bewaren."
+  ],
+  "theory": "Voor Musonius is een voorwerp geen moreel goed op zichzelf. De keuze ervoor kan wel wijs of onwijs zijn. Zijn drie toetsen — verkrijgen, gebruiken, bewaren — maken zichtbaar of bezit het leven dient of vooral geld, tijd en waakzaamheid opeist. Dit raakt de stoïcijnse matigheid en rechtvaardigheid: middelen die je niet aan pronk besteedt, blijven beschikbaar voor anderen. Musonius veroordeelt luxe streng; de moderne oefening gebruikt zijn toets zonder elk mooi of duur voorwerp automatisch af te wijzen.",
+  "connections": [
+    "Verkiesbare maar niet beslissende bezittingen",
+    "Matigheid",
+    "Rechtvaardig omgaan met middelen"
+  ],
+  "diagram": [
+    "Wens voor een voorwerp",
+    "Verkrijgen?",
+    "Gebruiken?",
+    "Bewaren?",
+    "Kiezen"
+  ],
+  "concepts": [
+    {
+      "term": "Verkrijgen",
+      "meaning": "Wat kost het om het in huis te halen?",
+      "example": "Geld, moeite en tijd."
+    },
+    {
+      "term": "Gebruiken",
+      "meaning": "Helpt het bij het doel waarvoor je het wilt?",
+      "example": "Een tafel waarop je zonder zorgen kunt werken."
+    },
+    {
+      "term": "Bewaren",
+      "meaning": "Welke zorg vraagt het na de aankoop?",
+      "example": "Schoonmaken, beveiligen en repareren."
+    }
+  ],
+  "modernExample": {
+    "situation": "Je ziet een duur designmeubel voor je woonkamer.",
+    "automatic": "Je denkt vooral aan de uitstraling en de korting, en rekent het onderhoud niet mee.",
+    "stoic": "Je vraagt wat het meubel in gebruik toevoegt, hoe kwetsbaar het is en welke zorg het later vraagt. Dan kies je rustig."
+  },
+  "explain": "Musonius vraagt bij huisraad niet alleen: 'Is het mooi?' Hij kijkt ook naar de moeite van aanschaf, het dagelijkse nut en de zorg daarna. Een gouden beker lest geen dorst beter dan een eenvoudige. Zo wordt kopen een oefening in oordeelsvermogen: wat helpt mijn leven en wat bindt mij aan extra gedoe? Zijn eigen afwijzing van luxe is strenger dan deze hedendaagse toepassing.",
+  "exercise": "Kies vóór je volgende niet-noodzakelijke aankoop één voorwerp. Noteer in drie woorden wat het vraagt bij verkrijgen, gebruiken en bewaren. Beslis daarna.",
+  "reflection": "Welk bezit vraagt meer aandacht van mij dan het me dagelijks oplevert?",
+  "remember": "De prijs van een ding loopt door na de kassa.",
+  "knowledgeAnchor": {
+    "name": "Musonius Rufus",
+    "concept": "Verkrijgen · gebruiken · bewaren",
+    "sentence": "Een goed voorwerp dient je leven zonder onnodige zorg te eisen."
+  }
+}
