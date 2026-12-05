@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-05",
+  "title": "Noem wat je ziet, niet wat je invult",
+  "theme": "Waarneming vóór oordeel over anderen",
+  "thinkerId": "epictetus",
+  "passage": "Iemand doet iets snel: zeg eerst dát het snel gaat, niet dat het slecht gebeurt.",
+  "attribution": "Epictetus, Enchiridion 45 · eigen Nederlandse parafrase; opgetekend door Arrianus",
+  "source": {
+    "label": "Epictetus, Enchiridion 45 (Grieks en vertaling)",
+    "url": "https://epictetus-enchiridion.org/en/chapters/enchiridion/45/"
+  },
+  "facts": [
+    "Epictetus werd in de jaren 50 n.Chr. geboren in Hierapolis, in Klein-Azië.",
+    "Hij leefde een tijd als slaaf in Rome en gaf later les in Nicopolis; hij stierf rond 135 n.Chr.",
+    "Zijn leerling Arrianus legde zijn onderwijs vast en stelde het beknopte Enchiridion samen.",
+    "In hoofdstuk 45 onderscheidt Epictetus zichtbaar gedrag — snel baden of veel wijn drinken — van een oordeel over de reden en morele kwaliteit ervan."
+  ],
+  "theory": "In de stoïcijnse kennisleer komt eerst een indruk (phantasia). Pas daarna geef je instemming (synkatathesis) aan wat die indruk volgens jou betekent. Epictetus oefent om bij een ander het zichtbare feit te benoemen zonder een onbekend motief alvast als zekerheid te behandelen. Dit verbiedt kritiek niet: bij aantoonbare schade mag en moet je handelen. Het vraagt wel dat je oordeel niet verder gaat dan je bewijs.",
+  "connections": [
+    "Indruk en instemming",
+    "Oordeelsvermogen",
+    "Rechtvaardigheid tegenover anderen"
+  ],
+  "diagram": [
+    "Gebeurtenis",
+    "Wat zag ik?",
+    "Wat vul ik in?",
+    "Navragen of toetsen",
+    "Pas dan oordelen"
+  ],
+  "concepts": [
+    {
+      "term": "Waarneming",
+      "meaning": "Wat je werkelijk kunt vaststellen",
+      "example": "Het antwoord bestaat uit één zin."
+    },
+    {
+      "term": "Invulling",
+      "meaning": "De betekenis die je eraan toevoegt",
+      "example": "Die collega is vast boos op mij."
+    },
+    {
+      "term": "Instemming",
+      "meaning": "De keuze om een uitleg als waar te aanvaarden",
+      "example": "Ik neem voorlopig alleen aan dat het bericht kort is."
+    }
+  ],
+  "modernExample": {
+    "situation": "Een collega antwoordt op je uitgebreide bericht met alleen: 'Prima.'",
+    "automatic": "Je noemt het bot en neemt aan dat de collega geïrriteerd is.",
+    "stoic": "Je zegt: het antwoord is kort. Je laat de reden open en vraagt alleen na als die voor je werk belangrijk is."
+  },
+  "explain": "Epictetus noemt iemand die snel baadt of veel wijn drinkt. Dat kun je zien; zijn oordeel of bedoeling ken je nog niet. Precies daar ontstaat een denkfout: van gedrag meteen naar een moreel etiket springen. Bij een kort bericht kun je hetzelfde oefenen: noteer het feit, markeer je aanname en toets die zo nodig. Dit is zorgvuldig oordelen, geen regel om echte schade te negeren.",
+  "exercise": "Schrijf bij één reactie van een ander vandaag twee regels: 'Ik zag ...' en 'Ik neem aan ...'. Vraag daarna of je voor die tweede regel bewijs hebt.",
+  "reflection": "Welk oordeel over iemand anders sprak ik vandaag uit alsof het een waarneming was?",
+  "remember": "Eerst zien, dan invullen.",
+  "knowledgeAnchor": {
+    "name": "Epictetus",
+    "concept": "Indruk en instemming",
+    "sentence": "Een kort bericht is een feit; een boos motief is nog een aanname."
+  }
+}

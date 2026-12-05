@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-04",
+  "title": "Een belofte is geen blind bevel",
+  "theme": "Trouw blijven als omstandigheden veranderen",
+  "thinkerId": "panaetius",
+  "passage": "Als de omstandigheden wezenlijk veranderen, kan het rechtvaardig zijn een belofte te herzien.",
+  "attribution": "Cicero, De officiis 1.31–32 · eigen Nederlandse parafrase; Panaetius is de stoïcijnse achtergrond, niet de bewezen auteur van deze formulering",
+  "source": {
+    "label": "Cicero, De officiis 1.31–32 (Latijn en vertaling)",
+    "url": "https://scriptura.si/works/cicero-de-officiis/1/"
+  },
+  "facts": [
+    "Panaetius van Rhodos leefde ongeveer van 185 tot 109 v.Chr. en werkte vanaf de jaren 140 v.Chr. ook in Rome.",
+    "Cicero schreef De officiis in 44 v.Chr. als werk over plichten voor zijn zoon Marcus; hij bouwde voort op Panaetius.",
+    "In 1.31–32 bespreekt Cicero het geval waarin een beloofde juridische hulp botst met de ernstige ziekte van een kind.",
+    "De precieze herkomst van dit voorbeeld binnen Cicero's bewerking is onzeker. De woorden en het voorbeeld zijn daarom aan Cicero toegeschreven."
+  ],
+  "theory": "In de stoïcijns beïnvloede plichtenleer is een belofte belangrijk omdat vertrouwen mensen verbindt. Cicero toetst haar aan de grondslagen van rechtvaardigheid: niemand schaden en het gemeenschappelijk belang dienen. Nieuwe feiten kunnen veranderen wat hier de passende handeling is. Dat geeft geen vrijbrief voor gemakzucht: vertel het de ander tijdig, leg uit wat veranderde en help een alternatief te vinden. Hoeveel van dit specifieke betoog rechtstreeks van Panaetius komt, is onderwerp van interpretatie.",
+  "connections": [
+    "Trouw aan je woord (fides)",
+    "Rechtvaardigheid",
+    "Passende handeling (kathēkon)"
+  ],
+  "diagram": [
+    "Belofte",
+    "Nieuwe feiten",
+    "Gevolgen voor betrokkenen",
+    "Eerlijk uitvoeren of herzien"
+  ],
+  "concepts": [
+    {
+      "term": "Belofte",
+      "meaning": "Een toezegging waarop iemand mag rekenen",
+      "example": "Ik help je vrijdag met de presentatie."
+    },
+    {
+      "term": "Nieuwe omstandigheid",
+      "meaning": "Een relevant feit dat de plichten verandert",
+      "example": "Een familielid heeft onverwacht dringende hulp nodig."
+    },
+    {
+      "term": "Rechtvaardige herziening",
+      "meaning": "De belangen opnieuw wegen en open communiceren",
+      "example": "Meteen afmelden en een vervanger zoeken."
+    }
+  ],
+  "modernExample": {
+    "situation": "Je hebt een collega hulp bij een presentatie beloofd; een familielid heeft onverwacht dringende hulp nodig.",
+    "automatic": "Je komt toch terwijl je elders nodig bent, of je zegt zonder uitleg op het laatste moment af.",
+    "stoic": "Je meldt het meteen, legt kort uit wat veranderde en helpt de collega een haalbaar alternatief te regelen."
+  },
+  "explain": "Cicero schrijft in een werk dat op Panaetius voortbouwt: trouw is waardevol, maar de oorspronkelijke afspraak is gemaakt onder eerdere omstandigheden. Als het nakomen nu meer schade veroorzaakt, moet je de plichten opnieuw wegen. De ethische stap is open communiceren en de ander niet onnodig laten zitten. Dit voorbeeld is van Cicero; we weten niet zeker of Panaetius het zelf zo formuleerde.",
+  "exercise": "Kies één afspraak die onder druk staat. Noteer in twee regels wat veranderde en wie daardoor geraakt wordt. Besluit daarna of je haar nakomt of tijdig een alternatief voorstelt.",
+  "reflection": "Welke belofte behandel ik als een regel zonder opnieuw naar de mensen erachter te kijken?",
+  "remember": "Trouw vraagt soms om eerlijk herzien.",
+  "knowledgeAnchor": {
+    "name": "Panaetius en Cicero",
+    "concept": "Passende plicht bij veranderde feiten",
+    "sentence": "Weeg de gevolgen opnieuw en wees eerlijk tegen wie op je rekent."
+  }
+}
