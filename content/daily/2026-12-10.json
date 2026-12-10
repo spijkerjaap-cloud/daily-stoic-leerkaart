@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-10",
+  "title": "Zet een grens zonder vijand",
+  "theme": "Voorzichtigheid zonder haat",
+  "thinkerId": "marcus",
+  "passage": "Je kunt iemand ontwijken of op afstand houden zonder hem meteen als vijand te zien.",
+  "attribution": "Marcus Aurelius, Meditaties 6.20 · eigen Nederlandse parafrase",
+  "source": {
+    "label": "Marcus Aurelius, Meditaties 6.20 (Grieks en vertaling)",
+    "url": "https://en.mouseia.org/texts/meditations/book-6"
+  },
+  "facts": [
+    "Marcus Aurelius leefde van 121 tot 180 n.Chr. en was Romeins keizer vanaf 161 n.Chr.",
+    "Hij schreef de Meditaties in het Grieks als persoonlijke oefeningen; een deel ontstond tijdens zijn latere veldtochten.",
+    "In 6.20 beschrijft hij een trainingspartner die met nagels of hoofd iemand raakt.",
+    "Marcus stelt voor alert te blijven en zo nodig uit de weg te gaan, zonder achterdocht of haat te voeden."
+  ],
+  "theory": "De stoïcijnse oefening scheidt een gebeurtenis van het verhaal dat je erover vormt. Marcus noemt een botsing op de oefenplaats: bescherm jezelf, maar maak van de ander niet automatisch een vijand. Hier werken praktische wijsheid en sociale gezindheid samen. Zijn voorbeeld gaat over wrijving tussen trainingspartners; bij opzettelijke schade of onveiligheid kan een stevige grens en hulp van anderen nodig zijn. Vriendelijkheid verplicht je niet om risico te blijven lopen.",
+  "connections": [
+    "Indruk en oordeel",
+    "Praktische wijsheid",
+    "Sociale gezindheid",
+    "Grenzen stellen"
+  ],
+  "diagram": [
+    "Wrijving",
+    "Wat weet ik zeker?",
+    "Kies een grens",
+    "Laat vijandigheid los"
+  ],
+  "concepts": [
+    {
+      "term": "Wrijving",
+      "meaning": "Een botsing of fout in contact met een ander",
+      "example": "Een collega onderbreekt je opnieuw."
+    },
+    {
+      "term": "Voorzichtigheid",
+      "meaning": "Een verstandige grens tegen herhaalde schade",
+      "example": "Je vraagt ruimte om je zin af te maken."
+    },
+    {
+      "term": "Vijandbeeld",
+      "meaning": "De stap van lastig gedrag naar een verhaal over een kwaadaardig persoon",
+      "example": "Hij probeert me altijd te saboteren."
+    }
+  ],
+  "modernExample": {
+    "situation": "Een collega onderbreekt je meerdere keren in een overleg.",
+    "automatic": "Je noemt hem een tegenstander, wordt fel en blijft het gesprek in je hoofd herhalen.",
+    "stoic": "Je zegt rustig: 'Ik maak mijn punt even af.' Na afloop bespreek je het patroon zo nodig apart, zonder de bedoeling van de collega te verzinnen."
+  },
+  "explain": "Marcus denkt aan een trainingspartner die je raakt. Je let de volgende keer beter op, maar je hoeft hem daarom niet te haten. Die combinatie is bruikbaar buiten de sportzaal: benoem wat er gebeurt, maak je grens duidelijk en voeg geen onbewezen vijandverhaal toe. Bij echte onveiligheid kies je meer bescherming en steun.",
+  "exercise": "Kies één kleine irritatie. Schrijf één grenszin zonder verwijt op en gebruik die als de situatie zich vandaag voordoet.",
+  "reflection": "Waar kan ik duidelijker begrenzen zonder de ander in mijn hoofd tot vijand te maken?",
+  "remember": "Een grens heeft geen haat nodig.",
+  "knowledgeAnchor": {
+    "name": "Marcus Aurelius",
+    "concept": "Voorzichtigheid zonder vijandbeeld",
+    "sentence": "Ik kan afstand nemen en toch menselijk blijven."
+  }
+}
