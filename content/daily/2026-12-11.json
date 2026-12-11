@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-11",
+  "title": "Neem je deel, laat de schaal gaan",
+  "theme": "Verlangen met maat bij kansen en bezit",
+  "thinkerId": "epictetus",
+  "passage": "Komt de schaal bij je, neem bescheiden je deel; gaat zij voorbij, houd haar niet vast.",
+  "attribution": "Epictetus, Enchiridion 15 · eigen Nederlandse parafrase; opgetekend door Arrianus",
+  "source": {
+    "label": "Epictetus, Enchiridion 15 (Grieks en vertaling)",
+    "url": "https://en.mouseia.org/texts/enchiridion/chapter-15"
+  },
+  "facts": [
+    "Epictetus werd in de jaren 50 n.Chr. geboren in Hierapolis en gaf later les in Nicopolis; hij stierf rond 135 n.Chr.",
+    "Zijn leerling Arrianus stelde het Enchiridion samen als korte weergave van Epictetus' onderwijs.",
+    "In hoofdstuk 15 vergelijkt Epictetus het leven met een maaltijd waarbij een schaal wordt rondgegeven.",
+    "Hij past het beeld ook toe op ambten en rijkdom; de tekst noemt daarnaast familieleden en eindigt met een religieus beeld van de goden."
+  ],
+  "theory": "Deze oefening hoort bij de stoïcijnse omgang met verlangen. Kansen, bezit en aanzien mag je passend gebruiken, maar je welzijn er niet aan vastmaken. Epictetus onderscheidt drie momenten: iets komt, gaat voorbij of is nog niet aan de beurt. Zo oefen je matigheid zonder passiviteit: je kunt je voorbereiden en een kans eerlijk nastreven, terwijl je haar niet opeist. Zijn antieke vergelijking van familieleden met voorwerpen aan tafel vraagt voorzichtigheid; zorg voor mensen blijft een eigen plicht, en het religieuze slot hoort bij zijn wereldbeeld.",
+  "connections": [
+    "Verlangen en afkeer",
+    "Matigheid",
+    "Eigen keuze en uitkomst",
+    "Passend handelen"
+  ],
+  "diagram": [
+    "Komt het? Neem met maat",
+    "Gaat het voorbij? Laat los",
+    "Nog niet? Bereid je voor"
+  ],
+  "concepts": [
+    {
+      "term": "Verlangen",
+      "meaning": "De neiging om iets naar je toe te trekken",
+      "example": "Je wilt graag een cursusplaats."
+    },
+    {
+      "term": "Matigheid",
+      "meaning": "Een kans gebruiken zonder er recht op te claimen",
+      "example": "Je meldt je aan en respecteert de verdeling."
+    },
+    {
+      "term": "Voorbereiding",
+      "meaning": "Een zinvolle stap zetten zolang de uitkomst open is",
+      "example": "Je werkt aan de vaardigheden voor een volgende ronde."
+    }
+  ],
+  "modernExample": {
+    "situation": "Er is één plek voor een gewilde opleiding en een collega krijgt die.",
+    "automatic": "Je blijft de beslissing bevechten en behandelt de kans alsof die van jou was.",
+    "stoic": "Je vraagt naar de criteria, feliciteert de collega en maakt een concreet plan voor een volgende gelegenheid."
+  },
+  "explain": "Epictetus laat je denken aan een schaal die tijdens een maaltijd rondgaat. Als die bij je komt, neem je een passend deel; gaat zij verder, dan trek je haar niet terug. Met kansen werkt het ook zo: doe wat redelijk is om mee te dingen, maar maak bezit of succes niet tot voorwaarde voor een goed leven. Zijn beeld over familie vraagt terughoudendheid: mensen zijn geen gerechten en verdienen blijvende zorg.",
+  "exercise": "Kies één kans waar je op wacht. Schrijf op: wat kan ik vandaag voorbereiden, en welke uitkomst kan ik niet opeisen?",
+  "reflection": "Aan welke kans trek ik in gedachten alsof de schaal alleen voor mij bedoeld is?",
+  "remember": "Neem met maat; laat gaan zonder wrok.",
+  "knowledgeAnchor": {
+    "name": "Epictetus",
+    "concept": "Verlangen met maat",
+    "sentence": "Ik kan me voorbereiden zonder een uitkomst op te eisen."
+  }
+}
