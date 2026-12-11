@@ -290,6 +290,7 @@ button.active {
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 .view > * { margin-bottom: 14px; }
 .daily-status { margin: 0 3px 10px; color: #ecf2ec; font-size: .83rem; font-weight: 700; }
+.daily-audio audio { display: block; width: 100%; margin-top: 12px; }
 #dailyContent { display: grid; gap: 14px; }
 #dailyContent > * { margin: 0; }
 .daily-hero { display: flex; justify-content: space-between; align-items: center; gap: 16px; }

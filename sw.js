@@ -1,9 +1,9 @@
-const CACHE_NAME = "daily-stoic-pwa-v5";
+const CACHE_NAME = "daily-stoic-pwa-v6";
 const ASSETS = [
   "./",
   "./index.html",
-  "./styles.css?v=4",
-  "./app.js?v=4",
+  "./styles.css?v=5",
+  "./app.js?v=5",
   "./ai-config.json",
   "./content/daily/index.json",
   "./content/daily/2026-10-03.json",

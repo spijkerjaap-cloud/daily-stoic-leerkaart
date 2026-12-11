@@ -91,6 +91,7 @@ function niceDate(date) {
   return new Intl.DateTimeFormat("nl-NL",{day:"numeric",month:"long",year:"numeric",timeZone:"Europe/Amsterdam"}).format(new Date(date+"T12:00:00Z"));
 }
 let dailyIndex = [];
+let displayedLessonDate = null;
 async function fetchJson(path) {
   const response=await fetch(path,{cache:"no-store"});
   if(!response.ok) throw new Error(`Bestand niet beschikbaar (${response.status})`);
@@ -103,11 +104,13 @@ function renderDailyLesson(lesson) {
   const image=THINKER_VISUALS[lesson.thinkerId]?.image;
   const concepts=(lesson.concepts||[]).map((item)=>`<tr><td><strong>${esc(item.term)}</strong></td><td>${esc(item.meaning)}</td><td>${esc(item.example)}</td></tr>`).join("");
   const diagram=(lesson.diagram||[]).map((item,index)=>`${index?'<span class="daily-arrow" aria-hidden="true">→</span>':""}<span class="daily-node">${esc(item)}</span>`).join("");
+  displayedLessonDate=lesson.date;
   $("#dailyContent").innerHTML=`
     <article class="quote-panel daily-hero">
       <div><p class="theme">${esc(lesson.theme)} · ${esc(niceDate(lesson.date))}</p><h3 class="display-title">${esc(lesson.title)}</h3><blockquote>“${esc(lesson.passage)}”</blockquote><p class="source">${esc(lesson.attribution)}</p></div>
       ${image?`<img class="daily-thinker-image" src="./assets/thinkers/${image}" alt="" width="124" height="124">`:""}
     </article>
+    <article class="card daily-audio" id="dailyAudio" hidden><h3>Luister naar de les</h3><audio id="dailyAudioPlayer" controls preload="none"></audio><p>Een korte Nederlandstalige luisterles voor je ochtend.</p></article>
     <article class="card"><h3>Wie zei dit?</h3><ul>${(lesson.facts||[]).map((fact)=>`<li>${esc(fact)}</li>`).join("")}</ul></article>
     <article class="card"><h3>Waar past dit in de Stoa?</h3><p>${esc(lesson.theory)}</p><div class="tag-list">${(lesson.connections||[]).map((item)=>`<span>${esc(item)}</span>`).join("")}</div></article>
     <article class="visual-card"><h3>Het idee in één beeld</h3><div class="daily-diagram" role="img" aria-label="${esc((lesson.diagram||[]).join(", dan "))}">${diagram}</div></article>
@@ -125,6 +128,12 @@ async function loadDailyLesson(date) {
     const lesson=await fetchJson(`./content/daily/${date}.json`);
     if(lesson.date!==date || !lesson.title || !lesson.source) throw new Error("Lesgegevens zijn ongeldig");
     renderDailyLesson(lesson);
+    const audioPath=`./content/audio/${date}.mp3`;
+    const audioResponse=await fetch(audioPath,{method:"HEAD",cache:"no-store"}).catch(()=>null);
+    if(audioResponse?.ok && displayedLessonDate===date && $("#dailyAudio")) {
+      $("#dailyAudioPlayer").src=audioPath;
+      $("#dailyAudio").hidden=false;
+    }
   } catch(error) {
     $("#dailyStatus").textContent="De les kon niet worden geladen: "+error.message;
     $("#dailyContent").innerHTML="";

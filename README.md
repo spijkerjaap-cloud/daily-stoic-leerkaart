@@ -10,6 +10,8 @@ Open de GitHub Pages-site en voeg die via **Zet op beginscherm** toe aan je tele
 
 De dagelijkse les komt uit `content/daily/index.json` en een afzonderlijk JSON-bestand per datum. De bestaande automatisering publiceert elke ochtend een nieuwe les. De app toont de nieuwste gepubliceerde les en bewaart eerdere lessen in het archief. Nieuwe lesbestanden voeg je toe met `node scripts/add-lesson.mjs YYYY-MM-DD`; `node scripts/validate-content.mjs` controleert het formaat.
 
+Vanaf 11 december 2026 heeft iedere nieuwe les ook een korte Nederlandse luisterversie. Maak die na het lesbestand met `node scripts/make-podcast.mjs YYYY-MM-DD`. Het script gebruikt de lokaal geïnstalleerde Nederlandse macOS-stem Xander en `ffmpeg`, en schrijft `content/audio/YYYY-MM-DD.mp3`. Publiceer het MP3-bestand tegelijk met de les; de afspeelknop verschijnt dan bovenaan de les in de PWA. Voor eerdere lessen zonder audio blijft de knop verborgen.
+
 De oefenvragen plannen begrippen opnieuw na 1, 3, 7, 14 en 30 dagen. Een fout antwoord laat het begrip vandaag terugkomen met een andere vraag. De planning blijft op hetzelfde apparaat bewaard en gaat mee in de JSON-back-up.
 
 ## AI-feedback bij verslagen
