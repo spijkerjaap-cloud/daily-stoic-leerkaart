@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-13",
+  "title": "Spreek alsof vandaag telt",
+  "theme": "Sterfelijkheid als toets voor woorden en daden",
+  "thinkerId": "marcus",
+  "passage": "Handel, spreek en denk alsof je leven vandaag zou kunnen eindigen.",
+  "attribution": "Marcus Aurelius, Meditaties 2.11 · eigen Nederlandse parafrase",
+  "source": {
+    "label": "Marcus Aurelius, Meditaties 2.11 (Griekse tekst)",
+    "url": "https://moderntranslationproject.com/marcus-aurelius/meditations/greek/book-2/"
+  },
+  "facts": [
+    "Marcus Aurelius leefde van 121 tot 180 n.Chr. en was vanaf 161 Romeins keizer.",
+    "Hij schreef zijn Meditaties in het Grieks als aantekeningen voor zichzelf, niet als boek voor een publiek.",
+    "In 2.11 betrekt hij de mogelijkheid van de dood op handelen, spreken en denken in het huidige moment.",
+    "De rest van 2.11 bespreekt goden en voorzienigheid en noemt leven, dood, roem en bezit niet bepalend voor deugd."
+  ],
+  "theory": "Dit is stoïcijnse aandacht voor de eindigheid van het leven. Marcus gebruikt die gedachte om zijn huidige keuze te toetsen: is wat ik nu zeg of doe eerlijk, zorgvuldig en passend? Hij verbindt dat met de stoïcijnse stelling dat deugd het goede is; levensduur en aanzien bepalen de morele kwaliteit van een handeling niet. Zijn argument over goden en voorzienigheid hoort bij zijn antieke kosmologie. Ook wie die niet deelt, kan de vraag naar de kwaliteit van de huidige handeling gebruiken, zonder van sterfelijkheid een reden voor haast te maken.",
+  "connections": [
+    "Memento mori",
+    "Deugd boven uitkomst",
+    "Aandacht voor het heden",
+    "Passend spreken"
+  ],
+  "diagram": [
+    "Dit moment is eindig",
+    "Wat vraagt de situatie?",
+    "Zeg of doe het zorgvuldig"
+  ],
+  "concepts": [
+    {
+      "term": "Eindigheid",
+      "meaning": "De tijd voor een handeling is niet onbeperkt",
+      "example": "Een lastig maar belangrijk gesprek kan niet eindeloos wachten."
+    },
+    {
+      "term": "Deugd",
+      "meaning": "De kwaliteit van je oordeel en handeling",
+      "example": "Je spreekt eerlijk en met respect, ook zonder garantie op begrip."
+    },
+    {
+      "term": "Passend handelen",
+      "meaning": "Doen wat deze situatie redelijkerwijs van je vraagt",
+      "example": "Je kiest een rustig moment en begint het gesprek."
+    }
+  ],
+  "modernExample": {
+    "situation": "Je wilt iemand vertellen dat een eerdere opmerking van jou kwetsend was, maar je wacht op het perfecte moment.",
+    "automatic": "Je stelt het gesprek opnieuw uit en hoopt dat het vanzelf verdwijnt.",
+    "stoic": "Je kiest een geschikt moment, erkent concreet je fout en luistert naar het antwoord zonder vergeving op te eisen."
+  },
+  "explain": "Marcus schrijft zichzelf voor om te handelen, spreken en denken met de mogelijkheid van de dood voor ogen. Hij zegt daarmee niet dat je alles vandaag moet afwerken. Hij vraagt of de handeling die nu voor je ligt goed genoeg is om voor te staan. Bij een uitgesteld excuus betekent dat: stop met het zoeken naar een volmaakt moment, kies een passend moment en spreek eerlijk. Of de ander je vergeeft, ligt niet volledig in jouw hand.",
+  "exercise": "Kies één zin die je te lang uitstelt. Formuleer haar eerlijk en vriendelijk, en bepaal een geschikt moment om haar vandaag te zeggen.",
+  "reflection": "Wat zou ik vandaag anders zeggen als ik mijn tijd niet vanzelfsprekend vond?",
+  "remember": "Laat eindigheid je woorden zorgvuldiger maken, niet sneller.",
+  "knowledgeAnchor": {
+    "name": "Marcus Aurelius",
+    "concept": "Memento mori en passend handelen",
+    "sentence": "Ik kan dit moment goed gebruiken zonder de afloop te bezitten."
+  }
+}
