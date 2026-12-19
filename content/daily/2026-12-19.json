@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-19",
+  "title": "Respect is geen blinde gehoorzaamheid",
+  "theme": "Familie, gezag en rechtvaardigheid",
+  "thinkerId": "musonius",
+  "passage": "Een ouder eren betekent niet dat je iets verkeerds moet doen omdat die het vraagt.",
+  "attribution": "Musonius Rufus, Les XVI · eigen Nederlandse parafrase van de overgeleverde les",
+  "source": {
+    "label": "Musonius Rufus, Les XVI, vertaling van Cora E. Lutz",
+    "url": "https://askthestoics.org/library/musonius-rufus-lectures/16"
+  },
+  "facts": [
+    "Musonius Rufus werd vóór 30 n.Chr. geboren in Volsinii, in het huidige Italië, en gaf les in Rome.",
+    "Keizer Nero verbande hem in 65 n.Chr. naar Gyaros; in 68 kon hij terugkeren.",
+    "Zijn eigen geschriften zijn niet bewaard. Les XVI kennen we via latere overlevering van zijn onderwijs.",
+    "De les begint met een jongeman die filosofie wil studeren, terwijl zijn vader dat verbiedt; Musonius bespreekt vervolgens ook bevelen om iets onrechtvaardigs te doen."
+  ],
+  "theory": "De Stoïcijnse deugd van rechtvaardigheid geeft richting aan rollen en plichten. Ouders verdienen aandacht en respect, maar familiegezag maakt een schadelijke of oneerlijke handeling niet juist. Musonius onderscheidt luisteren naar goed advies van slaafs uitvoeren wat iemand opdraagt. Zijn betoog veronderstelt dat ouders het goede voor hun kind willen; dat is niet in elk gezin waar. Wie met dwang of geweld te maken heeft, mag afstand en steun zoeken.",
+  "connections": [
+    "Rechtvaardigheid boven rolverwachting",
+    "Passend handelen",
+    "Praktisch oordeel",
+    "Respectvolle grens"
+  ],
+  "diagram": [
+    "Verzoek van een ouder",
+    "Is de handeling eerlijk en veilig?",
+    "Ja: help waar passend",
+    "Nee: weiger en zoek een goed alternatief"
+  ],
+  "concepts": [
+    {
+      "term": "Respect",
+      "meaning": "De ander serieus nemen in toon en aandacht",
+      "example": "Je luistert uit en legt je keuze rustig uit."
+    },
+    {
+      "term": "Gehoorzaamheid",
+      "meaning": "Een verzoek uitvoeren wanneer dat ook passend is",
+      "example": "Je helpt met een eerlijke aanvraag."
+    },
+    {
+      "term": "Rechtvaardigheid",
+      "meaning": "Geen onwaarheid of schade veroorzaken voor familievoordeel",
+      "example": "Je weigert een onjuist verhaal te vertellen."
+    }
+  ],
+  "modernExample": {
+    "situation": "Een ouder vraagt je om voor familievoordeel een onwaar verhaal te vertellen.",
+    "automatic": "Je stemt toe om ruzie te vermijden, of reageert meteen boos.",
+    "stoic": "Je erkent het belang van je ouder, weigert de onwaarheid rustig en zoekt samen naar een eerlijk alternatief."
+  },
+  "explain": "Een leerling vroeg Musonius of hij zijn vader altijd moest gehoorzamen. Musonius antwoordde dat je ouders behoort te respecteren, maar niet behoort mee te doen aan iets verkeerds. Hij noemt een onkundig medisch advies en een oneerlijk bevel als voorbeelden. De kern is: een rol bepaalt niet op zichzelf wat juist is. Luister, toets de handeling en leg een grens helder uit. Zijn aanname dat ouders altijd het beste willen, gaat niet voor ieder gezin op.",
+  "exercise": "Schrijf één rustige grenszin voor een klein verzoek waar je niet achter staat: 'Ik begrijp waarom je dit wilt; ik kan dit niet doen, maar ik kan wel ...'",
+  "reflection": "Waar verwar ik respect voor iemand met instemmen met diens verzoek?",
+  "remember": "Ik kan respect tonen en toch nee zeggen.",
+  "knowledgeAnchor": {
+    "name": "Musonius Rufus",
+    "concept": "Rechtvaardigheid begrenst gehoorzaamheid",
+    "sentence": "Een familierol heft mijn verantwoordelijkheid niet op."
+  }
+}
