@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-20",
+  "title": "De stilte begint niet bij de buren",
+  "theme": "Lawaai en innerlijke onrust",
+  "thinkerId": "seneca",
+  "passage": "Een stille kamer helpt weinig als je gedachten nog met elkaar ruziën.",
+  "attribution": "Seneca, Brieven aan Lucilius 56.5–7 · eigen Nederlandse parafrase",
+  "source": {
+    "label": "Seneca, Brieven aan Lucilius 56 (Latijnse tekst)",
+    "url": "https://www.lateinlex.de/?call=Puc&permalink=Sen_epist_6_56"
+  },
+  "facts": [
+    "Seneca leefde ongeveer van 4 v.Chr. tot 65 n.Chr. en schreef zijn Brieven aan Lucilius waarschijnlijk rond 62–65 n.Chr.",
+    "In brief 56 zegt hij dat hij boven een druk badhuis woont en stemmen, plonsen en ander lawaai hoort.",
+    "Hij merkt op dat onderbroken geluid hem meer hindert dan een voortdurend geluid.",
+    "Daarna beschrijft hij iemand die zelfs in een stil huis door zorgen geen rust vindt."
+  ],
+  "theory": "Seneca onderscheidt het geluid buiten je van de strijd tussen je eigen zorgen en verlangens. Dat past bij de stoïcijnse oefening om een indruk te onderzoeken voordat je haar je handelen laat sturen. Een stillere plek kan echt helpen; zijn punt is dat een rustige omgeving innerlijke onrust niet vanzelf oplost. Hij schrijft vanuit zijn eigen ervaring. Bij overprikkeling, gehoorproblemen of slaaptekort is praktische bescherming tegen geluid juist verstandig.",
+  "connections": [
+    "Indruk en oordeel",
+    "Innerlijke rust",
+    "Praktische omstandigheden",
+    "Aandacht voor de volgende stap"
+  ],
+  "diagram": [
+    "Geluid buiten",
+    "Wat hindert me precies?",
+    "Demp wat kan",
+    "Benoem zorg en kies één stap"
+  ],
+  "concepts": [
+    {
+      "term": "Geluid",
+      "meaning": "Een echte omstandigheid die je soms kunt beperken",
+      "example": "Je gaat verder van de drukke deur zitten."
+    },
+    {
+      "term": "Innerlijke onrust",
+      "meaning": "Zorgen of verlangens die blijven draaien, ook in stilte",
+      "example": "Je denkt steeds aan een lastig gesprek."
+    },
+    {
+      "term": "Gerichte stap",
+      "meaning": "Een haalbare handeling na het onderzoeken van beide",
+      "example": "Je schrijft eerst de kern van je bericht op."
+    }
+  ],
+  "modernExample": {
+    "situation": "Je wilt een bericht schrijven in een drukke trein en raakt afgeleid door gesprekken om je heen.",
+    "automatic": "Je ergert je aan elke stem, terwijl je blijft piekeren over wat de ontvanger zal denken.",
+    "stoic": "Je zoekt zo mogelijk een rustigere plek of gebruikt oordoppen. Daarna benoem je je zorg en schrijft één heldere eerste zin."
+  },
+  "explain": "Seneca woont in zijn voorbeeld boven een lawaaiig badhuis. Toch vraagt hij of de grootste onrust soms in zijn eigen gedachten zit. Zelfs een stil huis geeft geen rust als angst en verlangen blijven botsen. Dat betekent niet dat geluid onbelangrijk is: demp het wanneer dat kan. Kijk daarna welk probleem nog overblijft en wat je ermee kunt doen. Zijn stevige uitspraak over innerlijke rust is een filosofische oefening, geen eis dat iedereen zich overal moet kunnen concentreren.",
+  "exercise": "Neem bij één afleiding dertig seconden. Noteer: welk geluid kan ik beperken, welke zorg blijft over en wat is mijn eerstvolgende stap?",
+  "reflection": "Welke onrust bleef vandaag bestaan toen het om mij heen stil werd?",
+  "remember": "Maak de omgeving werkbaar en geef ook je zorgen een naam.",
+  "knowledgeAnchor": {
+    "name": "Seneca",
+    "concept": "Uiterlijk lawaai en innerlijke onrust",
+    "sentence": "Stilte buiten helpt; helderheid binnen vraagt een eigen stap."
+  }
+}
