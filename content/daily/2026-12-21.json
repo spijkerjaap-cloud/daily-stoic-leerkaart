@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-21",
+  "title": "Durf de beginner te zijn",
+  "theme": "Leren zonder indruk te maken",
+  "thinkerId": "epictetus",
+  "passage": "Wie wil groeien, moet kunnen verdragen dat anderen hem soms onwetend vinden.",
+  "attribution": "Epictetus, Enchiridion 13 · eigen Nederlandse parafrase; opgetekend door Arrianus",
+  "source": {
+    "label": "Epictetus, Enchiridion 13 (Griekse tekst en toelichting)",
+    "url": "https://dcc.dickinson.edu/ar/epictetus-encheiridion/chapter-13"
+  },
+  "facts": [
+    "Epictetus werd in de jaren 50 n.Chr. geboren in Hierapolis, in het huidige Turkije.",
+    "Hij leefde een tijd als slaaf in Rome, studeerde bij Musonius Rufus en gaf later les in Nicopolis.",
+    "Epictetus schreef zelf geen boek; zijn leerling Arrianus stelde het Enchiridion samen uit zijn onderwijs.",
+    "In hoofdstuk 13 waarschuwt hij dat zorg om hoe wijs je lijkt kan botsen met zorg voor je eigen keuze en karakter."
+  ],
+  "theory": "Epictetus noemt het vermogen om indrukken te beoordelen en te kiezen prohairesis. Je kunt je eigen leerhouding oefenen, terwijl het oordeel van anderen buiten je directe macht ligt. Daarom mag je een vraag stellen die eenvoudig klinkt. De oude tekst gebruikt harde woorden voor de reputatie van een beginner; dat is geen oproep om kennis te minachten. Bij werk met gevolgen voor anderen hoort juist zorgvuldig leren en deskundigheid vragen.",
+  "connections": [
+    "Prohairesis: eigen keuze",
+    "Reputatie als externe zaak",
+    "Indruk en oordeel",
+    "Wijsheid door leren"
+  ],
+  "diagram": [
+    "Ik begrijp iets niet",
+    "Vrees om dom te lijken",
+    "Vraag wat ik moet weten",
+    "Oefen met het antwoord"
+  ],
+  "concepts": [
+    {
+      "term": "Reputatie",
+      "meaning": "Wat anderen van je denken",
+      "example": "Een collega vindt mijn vraag misschien simpel."
+    },
+    {
+      "term": "Prohairesis",
+      "meaning": "Je vermogen om bewust te oordelen en te kiezen",
+      "example": "Ik besluit toch om uitleg te vragen."
+    },
+    {
+      "term": "Vooruitgang",
+      "meaning": "Beter leren handelen door correctie en oefening",
+      "example": "Ik pas de uitleg meteen toe."
+    }
+  ],
+  "modernExample": {
+    "situation": "Tijdens een cursus begrijp je een basisstap niet, terwijl de rest al verder lijkt.",
+    "automatic": "Je knikt alsof je het snapt en maakt de opdracht later met een gok af.",
+    "stoic": "Je stelt één precieze vraag, noteert het antwoord en oefent de stap opnieuw."
+  },
+  "explain": "Epictetus zegt in Enchiridion 13 dat je vooruitgang niet tegelijk aan je eigen keuzes én aan je imago kunt ophangen. Wie vooral geleerd wil lijken, vraagt minder snel om hulp. Daarom is een eenvoudige vraag soms moedig. De reputatie die anderen je geven is onzeker; je leerhandeling ligt dichter bij je eigen keuze. Hij vraagt geen gespeelde domheid: juist bij belangrijk werk is eerlijk erkennen wat je niet weet verstandig.",
+  "exercise": "Stel vandaag één concrete vraag over iets wat je nog niet begrijpt. Schrijf het antwoord in je eigen woorden op.",
+  "reflection": "Wanneer deed ik alsof ik iets wist om mijn imago te beschermen?",
+  "remember": "Een eerlijke vraag is een stap vooruit.",
+  "knowledgeAnchor": {
+    "name": "Epictetus",
+    "concept": "Prohairesis boven reputatie",
+    "sentence": "Ik kies leren, ook als mijn vraag eenvoudig klinkt."
+  }
+}
