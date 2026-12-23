@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-23",
+  "title": "Geef aandacht, geen rekening",
+  "theme": "Een geschenk als weldaad",
+  "thinkerId": "seneca",
+  "passage": "Een weldaad is een daad van goede wil. De bedoeling waarmee je geeft, telt mee met wat je geeft.",
+  "attribution": "Seneca, De beneficiis 1.6.1 · eigen Nederlandse parafrase",
+  "source": {
+    "label": "Seneca, De beneficiis 1.6.1 (Latijn en bespreking)",
+    "url": "https://bora.uib.no/bora-xmlui/bitstream/handle/1956/24232/Konstan.pdf?isAllowed=y&sequence=1"
+  },
+  "facts": [
+    "Seneca leefde ongeveer van 4 v.Chr. tot 65 n.Chr. en werkte als schrijver en staatsman in Rome.",
+    "De beneficiis is een werk in zeven boeken over geven, ontvangen en dankbaarheid, geschreven in de jaren 50–60 n.Chr.",
+    "In 1.6.1 noemt Seneca een weldaad een daad van goede wil en legt hij nadruk op de bedoeling van de gever.",
+    "Geschenken en gunsten speelden in het Romeinse sociale leven ook een rol in patronage en wederzijdse verplichtingen."
+  ],
+  "theory": "Voor Seneca is een geschenk meer dan een voorwerp: de weldaad zit in een welwillende handeling. Dat past bij de stoïcijnse ethiek, die karakter, rechtvaardigheid en zorgvuldig handelen centraal zet. De behoefte van de ontvanger blijft belangrijk; een warme bedoeling vervangt geen passende hulp. Uitleggers verschillen over hoe centraal de vreugde van gever en ontvanger in Seneca's definitie staat.",
+  "connections": [
+    "Welwillendheid",
+    "Rechtvaardigheid",
+    "Passend handelen",
+    "Wederkerigheid zonder boekhouding"
+  ],
+  "diagram": [
+    "Ik wil iets geven",
+    "Wat heeft de ander nodig?",
+    "Kies een passend gebaar",
+    "Geef zonder rekening bij te houden"
+  ],
+  "concepts": [
+    {
+      "term": "Weldaad",
+      "meaning": "Een handeling die iemand met goede wil ten goede komt",
+      "example": "Je brengt een maaltijd naar een overbelaste vriend."
+    },
+    {
+      "term": "Bedoeling",
+      "meaning": "Waarom en met welke houding je iets geeft",
+      "example": "Je helpt om de ander te steunen, niet om indruk te maken."
+    },
+    {
+      "term": "Passendheid",
+      "meaning": "Je stemt je hulp af op de werkelijke situatie van de ander",
+      "example": "Je vraagt of een maaltijd welkom is voordat je die brengt."
+    }
+  ],
+  "modernExample": {
+    "situation": "Je zoekt een cadeau voor een vriend die het deze week erg druk heeft.",
+    "automatic": "Je koopt snel iets duurs om royaal over te komen en hoopt op een even groot gebaar terug.",
+    "stoic": "Je vraagt wat zou helpen en biedt bijvoorbeeld een maaltijd of een rustig uur praktische hulp aan, zonder tegenprestatie te verwachten."
+  },
+  "explain": "Seneca bespreekt in De beneficiis wat een gift tot een weldaad maakt. In 1.6.1 verschuift de aandacht van het voorwerp naar de welwillende handeling van de gever. Een hoog prijskaartje bewijst dus nog geen goed karakter. Ook de ontvanger telt: een passend geschenk helpt werkelijk en respecteert diens keuze. In het Romeinse leven konden gunsten verplichtingen scheppen; Seneca's nadruk op goede wil doorbreekt die boekhouding. Over de precieze rol van wederzijdse vreugde verschillen uitleggers, maar de kern is praktisch: geef zorgvuldig en zonder verborgen rekening.",
+  "exercise": "Denk aan één persoon. Noteer wat die nu kan gebruiken en bied vandaag één klein, passend gebaar aan zonder iets terug te verwachten.",
+  "reflection": "Wanneer telde voor mij de prijs van een cadeau zwaarder dan wat de ander werkelijk nodig had?",
+  "remember": "Een goed geschenk begint met aandacht.",
+  "knowledgeAnchor": {
+    "name": "Seneca",
+    "concept": "Weldaad als welwillende handeling",
+    "sentence": "Ik kijk wat helpt en geef zonder een tegenprestatie te berekenen."
+  }
+}
