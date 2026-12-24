@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-24",
+  "title": "Maak plaats aan tafel",
+  "theme": "Matigheid en rechtvaardigheid bij een maaltijd",
+  "thinkerId": "musonius",
+  "passage": "Wie voor zichzelf beter eten bewaart dan voor zijn gasten, mist ook aan tafel de juiste maat.",
+  "attribution": "Musonius Rufus, Les 18B · eigen Nederlandse parafrase van de overgeleverde Griekse tekst",
+  "source": {
+    "label": "Musonius Rufus, Les 18B (vertaling Cora E. Lutz, 1947)",
+    "url": "https://thestoiclibrary.com/musonius/20"
+  },
+  "facts": [
+    "Musonius Rufus werd vóór 30 n.Chr. geboren in Volsinii en doceerde in de eerste eeuw in Rome.",
+    "Hij was een leermeester van Epictetus; zijn lessen zijn in het Grieks door anderen overgeleverd, onder meer via Stobaeus.",
+    "In Les 18B bespreekt hij eten als dagelijkse oefening in zelfbeheersing en noemt hij ook ongelijke bediening van gasten.",
+    "De precieze datum waarop hij deze les uitsprak is onbekend; de overgeleverde tekst is geen dagboekpassage voor 24 december."
+  ],
+  "theory": "Musonius verbindt matigheid aan rechtvaardigheid. Aan tafel gaat het niet alleen om hoeveel je neemt, maar ook om hoe je anderen behandelt. Zijn kritiek op een gastheer die zichzelf beter bedient, past bij de stoïcijnse gedachte dat deugd zichtbaar wordt in gewone handelingen. Zijn strenge oordeel over eetplezier en zijn antieke ideeën over voeding hoef je niet letterlijk over te nemen; rekening houden met gezondheid, allergieën en ieders behoefte is vandaag een betere toepassing.",
+  "connections": ["Matigheid", "Rechtvaardigheid", "Passend handelen", "Filosofie als oefening"],
+  "diagram": ["Maaltijd begint", "Wie krijgt wat?", "Zie ieders behoefte", "Deel eerlijk en eet rustig"],
+  "concepts": [
+    {"term": "Matigheid", "meaning": "Je verlangen naar eten stuurt je gedrag niet alleen", "example": "Je neemt eerst een portie en kijkt of er genoeg is voor iedereen."},
+    {"term": "Rechtvaardigheid", "meaning": "Je telt de belangen van anderen mee", "example": "De gast krijgt dezelfde aandacht als de gastheer."},
+    {"term": "Passende zorg", "meaning": "Eerlijk delen houdt ook rekening met verschillende behoeften", "example": "Je vraagt naar allergieën en dieetwensen."}
+  ],
+  "modernExample": {
+    "situation": "Bij een feestelijk diner is er van het populairste gerecht maar weinig.",
+    "automatic": "Je schept jezelf snel een grote portie op voordat de anderen aan de beurt zijn.",
+    "stoic": "Je vraagt wie het gerecht kan eten, neemt bescheiden en zorgt dat iedereen een passende keuze heeft."
+  },
+  "explain": "Musonius Rufus bespreekt in Les 18B hoe je aan het eten kunt zien of iemand zelfbeheersing oefent. Hij noemt ook de gastheer die zichzelf ander of meer eten geeft dan zijn gasten. Daarmee komt naast matigheid rechtvaardigheid in beeld: een maaltijd is een kleine sociale praktijk. Zijn tekst is streng over plezier en goedkoop voedsel. Dat antieke voedingsadvies is geen moderne medische regel. De bruikbare vraag is: laat ik aan tafel merken dat anderen evenzeer meetellen, met hun eigen behoeften en grenzen?",
+  "exercise": "Vraag bij de volgende gezamenlijke maaltijd één persoon wat die nodig heeft en zorg dat er voor diegene een passende keuze is.",
+  "reflection": "Wanneer dacht ik bij het delen eerst aan mijn eigen portie?",
+  "remember": "Aan tafel telt iedereen mee.",
+  "knowledgeAnchor": {
+    "name": "Musonius Rufus",
+    "concept": "Matigheid én rechtvaardigheid aan tafel",
+    "sentence": "Ik deel met aandacht voor wat ieder nodig heeft."
+  }
+}
