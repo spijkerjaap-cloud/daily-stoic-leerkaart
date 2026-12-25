@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-25",
+  "title": "Vier mee op jouw manier",
+  "theme": "Vrij blijven in de feestdrukte",
+  "thinkerId": "seneca",
+  "passage": "Doe met de anderen mee, maar kies bewust hoe je meedoet.",
+  "attribution": "Seneca, Brieven aan Lucilius 18.3–4 · eigen Nederlandse parafrase",
+  "source": {
+    "label": "Seneca, Brieven aan Lucilius 18.3–4 (Latijnse tekst)",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:latinLit:phi1017.phi015.perseus-lat2:18/"
+  },
+  "facts": [
+    "Seneca leefde ongeveer van 4 v.Chr. tot 65 n.Chr. en schreef zijn brieven aan Lucilius in de laatste jaren van zijn leven.",
+    "Brief 18 begint in december, wanneer Rome volgens Seneca druk is met de voorbereidingen voor de Saturnalia.",
+    "Hij bespreekt of hij zijn gewone gewoonten moet houden of met het feest van de stad moet meedoen.",
+    "In 18.3–4 zoekt hij een middenweg: tussen de mensen blijven zonder elk gebruik van de menigte over te nemen. Saturnalia was een Romeins feest, geen kerstfeest."
+  ],
+  "theory": "Dit is stoïcijnse vrijheid als bewuste keuze binnen een sociale situatie. Seneca wil niet automatisch met de menigte meegaan en zich ook niet demonstratief afzonderen. Het sluit aan bij zelfbeheersing, passend handelen en de stoïcijnse aandacht voor je eigen oordeel. Zijn strenge kritiek op feestelijke luxe is tijdgebonden; vreugde of samen vieren is op zichzelf geen fout.",
+  "connections": ["Eigen oordeel", "Passend handelen", "Zelfbeheersing", "Sociale verbondenheid"],
+  "diagram": ["De groep verwacht iets", "Wat past bij mijn waarden?", "Kies mijn manier van meedoen", "Blijf betrokken"],
+  "concepts": [
+    {"term": "Conformiteit", "meaning": "Meedoen omdat de groep het verwacht", "example": "Je zegt ja tegen een plan waar je geen ruimte voor hebt."},
+    {"term": "Eigen oordeel", "meaning": "Onderzoeken wat je redelijk en goed vindt", "example": "Je besluit hoe lang je wilt blijven."},
+    {"term": "Passend meedoen", "meaning": "De verbinding bewaren met een keuze die bij de situatie past", "example": "Je komt langs en vertrekt op tijd."}
+  ],
+  "modernExample": {
+    "situation": "Familie verwacht dat je de hele feestdag aan elk onderdeel meedoet.",
+    "automatic": "Je zegt overal ja op en raakt uitgeput, of je trekt je boos helemaal terug.",
+    "stoic": "Je kiest welke momenten je graag deelt en zegt rustig wanneer je rust nodig hebt."
+  },
+  "explain": "Seneca schrijft in december over de drukte rond de Romeinse Saturnalia. Hij vraagt zich af hoe je met een feest kunt meedoen zonder je keuzevermogen aan de menigte uit te besteden. Zijn antwoord is geen vaste regel voor ieder feest: blijf tussen de mensen, maar doe niet alles op dezelfde manier als zij. Voor ons kan dat betekenen dat je aanwezig bent en tegelijk een grens trekt. Saturnalia en Kerstmis zijn verschillende feesten; de overeenkomst is alleen de sociale druk om mee te doen. De antieke afkeer van luxe hoef je niet volledig te delen om zijn vraag te gebruiken.",
+  "exercise": "Kies vandaag één feestmoment dat je bewust wilt delen en één grens die je vriendelijk kunt aangeven.",
+  "reflection": "Waar deed ik mee uit verbondenheid, en waar alleen uit druk?",
+  "remember": "Ik kan meedoen zonder mezelf kwijt te raken.",
+  "knowledgeAnchor": {
+    "name": "Seneca",
+    "concept": "Bewust meedoen aan een feest",
+    "sentence": "Ik blijf verbonden en kies zelf hoe ik deelneem."
+  }
+}
