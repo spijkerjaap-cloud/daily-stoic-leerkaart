@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-26",
+  "title": "Ook niets doen is een keuze",
+  "theme": "Onrecht door nalaten",
+  "thinkerId": "marcus",
+  "passage": "Soms doe je onrecht door iets na te laten, niet alleen door iets te doen.",
+  "attribution": "Marcus Aurelius, Meditaties 9.5 · eigen Nederlandse parafrase",
+  "source": {
+    "label": "Marcus Aurelius, Meditaties 9.5 (Griekse tekst)",
+    "url": "https://moderntranslationproject.com/marcus-aurelius/meditations/greek/book-9/"
+  },
+  "facts": [
+    "Marcus Aurelius leefde van 121 tot 180 n.Chr. en regeerde vanaf 161 als Romeins keizer.",
+    "Hij schreef zijn Meditaties in het Grieks als persoonlijke filosofische aantekeningen; de precieze datum van 9.5 is onbekend.",
+    "Meditaties 9.5 is een korte zin waarin hij ook het nalaten van een handeling een mogelijke vorm van onrecht noemt.",
+    "De passage noemt geen concreet geval; wat iemand in een situatie redelijkerwijs had kunnen doen, vraagt dus om beoordeling."
+  ],
+  "theory": "In de stoïcijnse ethiek vraagt rechtvaardigheid om passend handelen ten opzichte van anderen. Een keuze om niets te doen kan moreel gewicht hebben wanneer je een duidelijke plicht ziet en veilig kunt helpen. Dit is geen eis om ieder probleem zelf op te lossen: kennis, draagkracht en risico bepalen wat redelijk is. De tekst zegt 'soms', niet 'altijd'.",
+  "connections": ["Rechtvaardigheid", "Passend handelen", "Moed", "Eigen keuze"],
+  "diagram": ["Ik zie een probleem", "Kan ik redelijk en veilig helpen?", "Kies één passende stap", "Handel of schakel hulp in"],
+  "concepts": [
+    {"term": "Nalaten", "meaning": "Een mogelijke handeling niet uitvoeren", "example": "Je ziet een onjuiste rekening maar zegt niets."},
+    {"term": "Plicht", "meaning": "Wat je in deze rol en situatie redelijkerwijs behoort te doen", "example": "Je wijst op een fout die de ander schaadt."},
+    {"term": "Passende stap", "meaning": "Een concrete actie binnen je kennis en mogelijkheden", "example": "Je meldt de fout aan degene die haar kan herstellen."}
+  ],
+  "modernExample": {
+    "situation": "Je merkt dat een collega ten onrechte de schuld krijgt van een fout die jij kunt ophelderen.",
+    "automatic": "Je zwijgt om ongemak te vermijden en hoopt dat het vanzelf overgaat.",
+    "stoic": "Je deelt rustig de feiten die je kent en helpt de fout recht te zetten."
+  },
+  "explain": "Marcus Aurelius schrijft in Meditaties 9.5 dat onrecht soms ook ontstaat doordat iemand iets nalaat. Dat maakt rechtvaardigheid actief: niet alleen schadelijke daden vermijden, maar een passende stap zetten wanneer je die kunt zien. Denk aan een collega die onterecht de schuld krijgt terwijl jij de feiten kent. Marcus noemt geen vaste plicht voor elk geval. Je moet nagaan wat je werkelijk weet, wat je veilig kunt doen en wie anders kan helpen. Soms is zelf handelen passend; soms is hulp inschakelen beter.",
+  "exercise": "Denk aan één kleine situatie waarin iemand baat heeft bij een feit dat jij kent. Deel dat feit vandaag met de juiste persoon.",
+  "reflection": "Waar noemde ik mijn zwijgen neutraal terwijl ik een passende stap zag?",
+  "remember": "Rechtvaardigheid vraagt soms om een stap.",
+  "knowledgeAnchor": {
+    "name": "Marcus Aurelius",
+    "concept": "Onrecht door nalaten",
+    "sentence": "Ik onderzoek welke veilige, eerlijke stap ik nu kan zetten."
+  }
+}
