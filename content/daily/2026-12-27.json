@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-27",
+  "title": "Kies een rol die je kunt dragen",
+  "theme": "Draagkracht en passende verplichtingen",
+  "thinkerId": "epictetus",
+  "passage": "Neem je een rol op je die je krachten te boven gaat, dan laat je ook liggen wat je wél goed had kunnen doen.",
+  "attribution": "Epictetus, Enchiridion 37 · eigen Nederlandse parafrase; opgetekend door Arrianus",
+  "source": {
+    "label": "Epictetus, Enchiridion 37 (Grieks met toelichting)",
+    "url": "https://dcc.dickinson.edu/ar/epictetus-encheiridion/chapter-37"
+  },
+  "facts": [
+    "Epictetus leefde ongeveer van 50 tot 135 n.Chr. en gaf later in zijn leven les in Nicopolis, in het huidige Griekenland.",
+    "Zijn leerling Arrianus legde zijn onderwijs vast; het Enchiridion is een korte selectie ervan.",
+    "In hoofdstuk 37 gebruikt de Griekse tekst het woord prosopon: gezicht, toneelmasker of de rol die iemand vervult.",
+    "De passage waarschuwt dat een onhaalbare rol ook tijd wegneemt van een rol die je wel goed had kunnen vervullen."
+  ],
+  "theory": "Voor Epictetus ligt goed handelen in de verstandige keuze die je nu maakt. Daarbij hoort dat je je verplichtingen en draagkracht eerlijk beoordeelt. De metafoor van een toneelrol gaat over passend handelen, niet over een vaststaand lot of een verbod om te groeien. Soms vraagt een nieuwe rol juist oefening en steun; het probleem is een toezegging zonder realistisch plan.",
+  "connections": ["Prohairesis", "Passend handelen", "Praktische wijsheid", "Zelfkennis"],
+  "diagram": ["Verzoek of ambitie", "Wat vraagt deze rol?", "Wat kan ik dragen met steun?", "Zeg bewust ja, pas aan of zeg nee"],
+  "concepts": [
+    {"term": "Rol", "meaning": "Een taak of verantwoordelijkheid die je op je neemt", "example": "Je organiseert een bijeenkomst."},
+    {"term": "Draagkracht", "meaning": "De tijd, kennis en energie die je werkelijk beschikbaar hebt", "example": "Je hebt deze week twee vrije avonden."},
+    {"term": "Passende keuze", "meaning": "Een toezegging die je zorgvuldig kunt uitvoeren", "example": "Je regelt de locatie en vraagt iemand anders voor de uitnodigingen."}
+  ],
+  "modernExample": {
+    "situation": "Na de feestdagen vraagt iemand je een groot vrijwilligersproject te leiden.",
+    "automatic": "Je zegt meteen ja omdat het eervol klinkt, terwijl je agenda al vol is.",
+    "stoic": "Je vraagt naar de taken en tijd, biedt een afgebakende bijdrage aan of zegt eerlijk dat je het nu niet kunt dragen."
+  },
+  "explain": "Epictetus vergelijkt een verantwoordelijkheid met een rol die je speelt. In Enchiridion 37 waarschuwt hij: kies je een rol boven je vermogen, dan verwaarloos je misschien de rol die wel bij je past. Dat is geen pleidooi voor klein blijven. Een nieuwe taak kan haalbaar worden met oefening, hulp en tijd. De vraag is of je de toezegging eerlijk kunt waarmaken. Vraag daarom wat de rol precies vraagt, wat je beschikbaar hebt en welke kleinere bijdrage echt helpt.",
+  "exercise": "Bekijk één toezegging voor de komende week. Schrijf op wat ze vraagt en welke begrenzing of hulp nodig is om haar goed te doen.",
+  "reflection": "Welke rol nam ik vooral aan om belangrijk te lijken?",
+  "remember": "Een eerlijk ja heeft een haalbare vorm.",
+  "knowledgeAnchor": {
+    "name": "Epictetus",
+    "concept": "Prosopon: een passende rol vervullen",
+    "sentence": "Ik kies een taak die ik met aandacht kan dragen."
+  }
+}
