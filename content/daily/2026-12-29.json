@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-29",
+  "title": "Rond vandaag iets af",
+  "theme": "Leef niet alleen in het toekomstige plan",
+  "thinkerId": "seneca",
+  "passage": "Stel niet alles uit: geef elke dag een eigen afronding.",
+  "attribution": "Seneca, Brieven aan Lucilius 101.7–8 · eigen Nederlandse parafrase",
+  "source": {
+    "label": "Seneca, Brieven aan Lucilius 101.7–8 (Latijnse tekst)",
+    "url": "https://reader.humanitext.ai/en/read/urn:cts:latinLit:phi1017.phi015.humanitext-lat2:101.1-101.8"
+  },
+  "facts": [
+    "Seneca leefde ongeveer van 4 v.Chr. tot 65 n.Chr. en schreef zijn brieven aan Lucilius in de laatste jaren van zijn leven.",
+    "In brief 101 beschrijft hij de onverwachte dood van zijn kennis Cornelius Senecio als aanleiding om uitstel te onderzoeken.",
+    "In 101.7 gebruikt hij de beeldspraak van dagelijks de rekening met het leven vereffenen.",
+    "In 101.8 vergelijkt hij een afgeronde dag met de laatste hand die je aan een werk legt."
+  ],
+  "theory": "Seneca's oefening hoort bij de stoïcijnse aandacht voor het huidige handelen. Toekomstplannen zijn nuttig, maar je huidige leven mag niet uitsluitend een wachtruimte worden. Een afgeronde dag betekent geen voltooide takenlijst: het kan ook een eerlijk gesprek, rust of een kleine goede handeling zijn. Zijn taal over sterfelijkheid is streng; je kunt de oefening gebruiken zonder jezelf tot voortdurende haast te dwingen.",
+  "connections": ["Memento mori", "Aandacht voor het heden", "Passend handelen", "Praktische wijsheid"],
+  "diagram": ["Groot plan voor later", "Wat telt vandaag?", "Doe één passende stap", "Sluit de dag bewust af"],
+  "concepts": [
+    {"term": "Uitstel", "meaning": "Iets wezenlijks steeds naar een onzekere later verschuiven", "example": "Je wilt iemand bedanken maar wacht op het perfecte moment."},
+    {"term": "Afronding", "meaning": "Een dag een bewuste, voldoende goede vorm geven", "example": "Je stuurt het bedankje vandaag."},
+    {"term": "Heden", "meaning": "De tijd waarin je werkelijk kunt kiezen en handelen", "example": "Je maakt nu tien minuten vrij voor dat gesprek."}
+  ],
+  "modernExample": {
+    "situation": "Je maakt plannen voor het nieuwe jaar en schuift een belangrijk gesprek vooruit.",
+    "automatic": "Je denkt dat je na januari vanzelf meer tijd en moed zult hebben.",
+    "stoic": "Je plant vandaag een kort gesprek of stuurt een eerlijk bericht, zonder te wachten op een perfect nieuw begin."
+  },
+  "explain": "Seneca hoort dat Cornelius Senecio onverwacht is gestorven en vraagt zich af hoeveel van het leven wij naar later schuiven. In brief 101.7–8 zegt hij dat je dagelijks de rekening met het leven kunt vereffenen en de laatste hand aan je dag kunt leggen. Dat is geen opdracht om alles af te krijgen. Het is een vraag naar één wezenlijke handeling die nu mogelijk is. Plannen voor volgend jaar mogen blijven, maar het leven waarin je kiest is vandaag.",
+  "exercise": "Kies één klein maar wezenlijk uitgesteld gebaar. Doe het vandaag in tien minuten of spreek er een concrete tijd voor af.",
+  "reflection": "Wat bleef ik uitstellen terwijl een kleine stap vandaag al mogelijk was?",
+  "remember": "Vandaag mag een eigen geheel zijn.",
+  "knowledgeAnchor": {
+    "name": "Seneca",
+    "concept": "Elke dag bewust afronden",
+    "sentence": "Ik geef vandaag vorm met één wezenlijke handeling."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-28",
+  "title": "Zie wat er al is",
+  "theme": "Waardering zonder krampachtig vasthouden",
+  "thinkerId": "marcus",
+  "passage": "Kijk naar het beste van wat je nu hebt en besef hoezeer je het zou missen; houd het tegelijk niet zo vast dat verlies je ontwricht.",
+  "attribution": "Marcus Aurelius, Meditaties 7.27 · eigen Nederlandse parafrase",
+  "source": {
+    "label": "Marcus Aurelius, Meditaties 7.27 (Griekse tekst en vertaling)",
+    "url": "https://verbaipsa.org/antike/selbstbetrachtungen/7.27/?fassung=marc-aurel-leopold-grc%2Cmarc-aurel-long-en"
+  },
+  "facts": [
+    "Marcus Aurelius leefde van 121 tot 180 n.Chr. en regeerde vanaf 161 als Romeins keizer.",
+    "Hij schreef de Meditaties in het Grieks als persoonlijke filosofische oefeningen; de precieze datum van 7.27 is onbekend.",
+    "In 7.27 laat hij aandacht voor aanwezige goede dingen volgen door een waarschuwing tegen te sterke gehechtheid.",
+    "De passage noemt geen specifieke bezittingen: de oefening kan ook gaan over tijd, gezondheid of een relatie."
+  ],
+  "theory": "Marcus combineert waardering met het stoïcijnse besef dat omstandigheden kunnen veranderen. Je mag genieten van wat er is, terwijl je je karakter niet volledig van het behoud ervan laat afhangen. Dit sluit aan bij aandacht, oordeel en het onderscheid tussen deugd en externe goederen. Zijn waarschuwing hoeft verdriet bij verlies niet weg te drukken; ze vraagt om minder vanzelfsprekendheid in het heden.",
+  "connections": ["Aandacht", "Hechting", "Oordeel over externe goederen", "Dankbaarheid"],
+  "diagram": ["Wat is er nu?", "Zie de waarde", "Geniet en zorg ervoor", "Laat ruimte voor verandering"],
+  "concepts": [
+    {"term": "Waardering", "meaning": "Opmerken wat het heden waardevol maakt", "example": "Je geniet van een rustig gesprek."},
+    {"term": "Hechting", "meaning": "Een goed zo vastgrijpen dat verandering ondraaglijk lijkt", "example": "Je eist dat elk volgend gesprek precies zo verloopt."},
+    {"term": "Extern goed", "meaning": "Iets waardevols dat niet volledig in jouw macht ligt", "example": "Tijd met een vriend."}
+  ],
+  "modernExample": {
+    "situation": "Je kijkt aan het einde van het jaar naar plannen die nog niet zijn gelukt.",
+    "automatic": "Je ziet vooral wat ontbreekt en mist een waardevolle middag met iemand dichtbij.",
+    "stoic": "Je merkt één concreet goed moment van vandaag op, geeft het aandacht en laat open hoe morgen eruitziet."
+  },
+  "explain": "Marcus Aurelius vraagt in Meditaties 7.27 om het beste van wat aanwezig is bewust te zien: je zou ernaar verlangen als het weg was. Hij voegt meteen een tweede stap toe: maak je er niet zo afhankelijk van dat mogelijk verlies je ontwricht. Dat is geen verbod op genieten of rouwen. Het is een oefening om vandaag minder als vanzelfsprekend te behandelen en tegelijk te erkennen dat mensen en omstandigheden veranderen.",
+  "exercise": "Noem één concreet moment of persoon die je vandaag waardeert. Geef er vijf minuten onverdeelde aandacht aan.",
+  "reflection": "Welk aanwezig goed zag ik pas toen ik dacht aan het missen ervan?",
+  "remember": "Waardeer wat er is; houd het met open handen vast.",
+  "knowledgeAnchor": {
+    "name": "Marcus Aurelius",
+    "concept": "Waardering met open handen",
+    "sentence": "Ik zie de waarde van vandaag zonder haar op te eisen voor morgen."
+  }
+}
