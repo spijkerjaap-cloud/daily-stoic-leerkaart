@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-30",
+  "title": "Laat je kennis iets doen",
+  "theme": "Van stoïcijnse uitleg naar oefening",
+  "thinkerId": "epictetus",
+  "passage": "Een tekst goed kunnen uitleggen is pas het begin; laat in je handelen zien wat je ervan leerde.",
+  "attribution": "Epictetus, Enchiridion 49 · eigen Nederlandse parafrase; opgetekend door Arrianus",
+  "source": {
+    "label": "Epictetus, Enchiridion 49 (Griekse tekst en toelichting)",
+    "url": "https://dcc.dickinson.edu/epictetus-encheiridion/chapter-49"
+  },
+  "facts": [
+    "Epictetus leefde ongeveer van 50 tot 135 n.Chr. en gaf les in Nicopolis, in het huidige Griekenland.",
+    "Zijn leerling Arrianus legde zijn onderwijs vast; het Enchiridion is een korte selectie ervan.",
+    "In hoofdstuk 49 noemt Epictetus Chrysippus, die in de derde eeuw v.Chr. de vroege Stoa in Athene systematiseerde.",
+    "Epictetus erkent het nut van uitleg, maar vraagt daarna of iemands daden met de gelezen leer overeenkomen."
+  ],
+  "theory": "De Stoa omvat logica, natuurleer en ethiek. Epictetus verwerpt zorgvuldig lezen niet: hij zoekt zelf iemand die Chrysippus kan uitleggen. Zijn toets komt daarna, bij het gebruik van de aanwijzingen in het leven. De maatstaf is geen perfecte prestatie na één les, maar een eerlijk verband tussen inzicht en gedrag.",
+  "connections": ["Stoïcijnse logica", "Praktische wijsheid", "Oefening", "Karakter"],
+  "diagram": ["Lees een idee", "Begrijp de bedoeling", "Kies één toepassing", "Kijk naar je gedrag"],
+  "concepts": [
+    {"term": "Uitleg", "meaning": "Een gedachte kunnen verhelderen", "example": "Je legt uit wat een eerste indruk is."},
+    {"term": "Toepassing", "meaning": "Een gedachte gebruiken bij een echte keuze", "example": "Je toetst je eerste indruk voordat je reageert."},
+    {"term": "Overeenstemming", "meaning": "Je woorden en handelingen in dezelfde richting brengen", "example": "Je spreekt rustig nadat je kalmte hebt aanbevolen."}
+  ],
+  "modernExample": {
+    "situation": "Je deelt een bericht over rustig reageren op kritiek en krijgt daarna zelf een scherp commentaar.",
+    "automatic": "Je schrijft onmiddellijk een felle reactie en verdedigt vooral je imago als kenner.",
+    "stoic": "Je leest het commentaar opnieuw, controleert wat feitelijk klopt en antwoordt kort en eerlijk."
+  },
+  "explain": "Epictetus spreekt in Enchiridion 49 over mensen die trots zijn dat ze de moeilijke boeken van Chrysippus kunnen uitleggen. Begrijpen is nodig: hij zoekt zelf een goede uitlegger. Maar daarna volgt de vraag die ertoe doet: gebruik je de aanwijzingen ook? Voor een nieuwe stoïcijnse les betekent dat niet dat je morgen volmaakt moet zijn. Kies één herkenbaar moment en oefen daar de gedachte. Zo krijgt kennis een spoor in je gedrag.",
+  "exercise": "Kies één idee uit een recente les. Schrijf één situatie op waarin je het vandaag concreet wilt oefenen en kijk vanavond wat je deed.",
+  "reflection": "Welk idee kon ik helder uitleggen, maar paste ik vandaag nog niet toe?",
+  "remember": "Begrijpen wordt sterker door doen.",
+  "knowledgeAnchor": {
+    "name": "Epictetus",
+    "concept": "Van uitleg naar toepassing",
+    "sentence": "Ik toets mijn begrip aan één concrete handeling."
+  }
+}
