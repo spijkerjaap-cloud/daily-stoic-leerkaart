@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-31",
+  "title": "Laat de wraakzucht achter",
+  "theme": "Krenking beantwoorden zonder vergelding",
+  "thinkerId": "musonius",
+  "passage": "Een krenking hoeft je niet in wraakzucht mee te trekken; kies een antwoord dat herstel mogelijk maakt.",
+  "attribution": "Musonius Rufus, Les X · eigen Nederlandse parafrase van de overgeleverde les",
+  "source": {
+    "label": "Musonius Rufus, Les X (vertaling Cora E. Lutz, 1947)",
+    "url": "https://thestoiclibrary.com/musonius/10"
+  },
+  "facts": [
+    "Musonius Rufus werd vóór 30 n.Chr. geboren in Volsinii en doceerde in de eerste eeuw in Rome.",
+    "Hij was een leermeester van Epictetus; zijn lessen zijn door anderen in het Grieks overgeleverd.",
+    "In Les X bespreekt hij belediging en geweld, en geeft hij de voorkeur aan een kalme, vergevingsgezinde reactie.",
+    "Hij zegt zelf geen rechtszaak wegens persoonlijke krenking te willen beginnen; dat is een strenge antieke positie, geen algemene moderne rechtsregel."
+  ],
+  "theory": "Musonius onderscheidt wat een ander doet van de houding waarmee jij reageert. Rechtvaardigheid en zelfbeheersing vragen om een antwoord zonder vergeldingsdrang. Zijn brede afwijzing van juridische stappen is betwistbaar: bij geweld, bedreiging of herhaald grensoverschrijdend gedrag kan bescherming of aangifte juist passend zijn. Vergeving betekent ook niet dat vertrouwen meteen terugkeert.",
+  "connections": ["Zelfbeheersing", "Rechtvaardigheid", "Vergeving", "Grenzen en bescherming"],
+  "diagram": ["Ik voel me gekrenkt", "Wat is er feitelijk gebeurd?", "Welke grens of herstelstap is nodig?", "Handel zonder wraakzucht"],
+  "concepts": [
+    {"term": "Krenking", "meaning": "Een woord of daad die je raakt", "example": "Iemand maakt een kleinerende opmerking."},
+    {"term": "Vergelding", "meaning": "De ander pijn willen doen om de pijn terug te geven", "example": "Je zoekt publiekelijk naar diens zwakke plek."},
+    {"term": "Herstel", "meaning": "Een stap die veiligheid, duidelijkheid of een werkbare relatie helpt", "example": "Je benoemt de opmerking en vraagt dat die stopt."}
+  ],
+  "modernExample": {
+    "situation": "Tijdens een familiebijeenkomst maakt iemand een scherpe opmerking over je werk.",
+    "automatic": "Je haalt direct een oude fout van die persoon aan om terug te steken.",
+    "stoic": "Je zegt dat de opmerking je raakt, vraagt om een andere toon en neemt afstand als dat nodig is."
+  },
+  "explain": "Musonius Rufus vraagt in Les X hoe een filosoof reageert op persoonlijke belediging. Hij prijst vergevingsgezindheid boven een reactie die door wraak wordt gedreven. Dat kan helpen bij een scherpe opmerking: benoem wat er gebeurde en stel een grens zonder terug te steken. Zijn eigen advies om nooit wegens een persoonlijke krenking te procederen is veel strenger dan deze oefening. Bij geweld of bedreiging kan hulp zoeken of aangifte doen juist verstandig en rechtvaardig zijn. Een jaar afsluiten betekent niet dat je alle schade moet vergeten; het betekent dat je de volgende stap niet aan wraakzucht overlaat.",
+  "exercise": "Denk aan één kleine krenking van dit jaar. Schrijf op welk feit je wilt benoemen en welke grens of herstelstap je rustig kunt kiezen.",
+  "reflection": "Welke reactie zou mij helpen zonder de ander terug te willen raken?",
+  "remember": "Een grens kan helder zijn zonder wraak.",
+  "knowledgeAnchor": {
+    "name": "Musonius Rufus",
+    "concept": "Vergevingsgezindheid met grenzen",
+    "sentence": "Ik kies herstel of bescherming zonder vergelding te zoeken."
+  }
+}
