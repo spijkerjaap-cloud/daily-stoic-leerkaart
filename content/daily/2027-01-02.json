@@ -1,0 +1,40 @@
+{
+  "date": "2027-01-02",
+  "title": "Keer terug zonder strafpreek",
+  "theme": "Herbeginnen na een misstap",
+  "thinkerId": "marcus",
+  "passage": "Als je van je beginselen afwijkt, keer dan terug en houd van de weg waarnaar je terugkeert.",
+  "attribution": "Marcus Aurelius, Meditaties 5.9 · eigen Nederlandse parafrase",
+  "source": {
+    "label": "Marcus Aurelius, Meditaties 5.9 (Grieks, editie Leopold 1908)",
+    "url": "https://moderntranslationproject.com/marcus-aurelius/meditations/greek/book-5/"
+  },
+  "facts": [
+    "Marcus Aurelius leefde van 121 tot 180 n.Chr. en was Romeins keizer vanaf 161.",
+    "Zijn Meditaties zijn persoonlijke notities voor zijn eigen morele oefening, geen toespraken tot een publiek.",
+    "In boek 5.9 schrijft hij dat je na een mislukking opnieuw naar de filosofie kunt terugkeren.",
+    "Hij vergelijkt die terugkeer met het verzorgen van zere ogen: hulp zoeken, niet jezelf laten bestraffen."
+  ],
+  "theory": "Voor Marcus is filosofie een oefening in redelijk en sociaal handelen. Een misstap vraagt om een nieuw oordeel en een passende daad. De terugkeer telt, ook als je niet voortdurend volgens je beginselen leeft.",
+  "connections": ["Deugd als richting", "Oordeel en keuze", "Zelfzorg zonder toegeeflijkheid"],
+  "diagram": ["Afwijken", "Opmerken", "Beginsel herinneren", "Opnieuw handelen"],
+  "concepts": [
+    {"term": "Beginsel", "meaning": "Een reden voor hoe je wilt handelen", "example": "Ik wil eerlijk en rustig spreken."},
+    {"term": "Terugkeer", "meaning": "Na een misstap weer kiezen volgens dat beginsel", "example": "Ik bied excuses aan en luister."},
+    {"term": "Redelijkheid", "meaning": "Een situatie opnieuw helder beoordelen", "example": "Mijn eerste reactie was niet mijn laatste keuze."}
+  ],
+  "modernExample": {
+    "situation": "Je goede voornemen om rustig te blijven sneuvelt bij de eerste drukke ochtend.",
+    "automatic": "Je noemt de hele dag mislukt en wordt nog kortaf tegen anderen.",
+    "stoic": "Je erkent de uitval, herstelt waar nodig en kiest bij het volgende gesprek opnieuw voor aandacht."
+  },
+  "explain": "Marcus schreef voor zichzelf, als keizer in de tweede eeuw. In Meditaties 5.9 verwacht hij geen ononderbroken perfecte uitvoering. Als je uit koers raakt, keer je terug naar wat redelijk en menselijk is. Zijn beeld van verzorging maakt duidelijk dat zelfonderzoek je moet helpen handelen, niet vastzetten in schaamte.",
+  "exercise": "Kies één moment waarop je vandaag uit koers raakte. Herstel het met één zin of één concrete daad.",
+  "reflection": "Welk beginsel kan ik bij mijn volgende keuze weer oppakken?",
+  "remember": "Een misstap eindigt wanneer je opnieuw goed kiest.",
+  "knowledgeAnchor": {
+    "name": "Marcus Aurelius",
+    "concept": "Terugkeer naar redelijk handelen",
+    "sentence": "Keer terug zonder strafpreek."
+  }
+}

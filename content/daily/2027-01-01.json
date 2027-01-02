@@ -1,0 +1,40 @@
+{
+  "date": "2027-01-01",
+  "title": "Zie de fout, zie de groei",
+  "theme": "Zelfonderzoek zonder zelfveroordeling",
+  "thinkerId": "seneca",
+  "passage": "Dat ik fouten opmerk die ik eerder niet zag, is al een teken van verandering.",
+  "attribution": "Seneca, Brieven aan Lucilius 6.1 · eigen Nederlandse parafrase",
+  "source": {
+    "label": "Seneca, Epistulae Morales 6.1 (Latijn)",
+    "url": "https://beta.perseus.tufts.edu/urn:cts:latinLit:phi1017.phi015.perseus-lat2:6/"
+  },
+  "facts": [
+    "Seneca werd rond het begin van onze jaartelling geboren in Corduba, het huidige Córdoba, en stierf in 65 n.Chr.",
+    "Hij werkte in Rome als schrijver, politicus en adviseur van keizer Nero.",
+    "De Brieven aan Lucilius zijn geschreven in Seneca's latere levensjaren, in de jaren 60 n.Chr.",
+    "In brief 6 schrijft hij dat hij verandering merkt, maar uitdrukkelijk niet beweert dat er niets meer aan hem te verbeteren valt."
+  ],
+  "theory": "Stoïcijnse vooruitgang vraagt eerlijk onderzoek van je oordelen en gewoonten. Een fout zien is nog geen deugd, maar maakt een betere keuze mogelijk. Seneca behandelt inzicht als een begin, niet als een diploma van volmaaktheid.",
+  "connections": ["Morele vooruitgang", "Oordeel onderzoeken", "Wijsheid als oefening"],
+  "diagram": ["Gewoonte", "Fout opmerken", "Oordeel toetsen", "Anders handelen"],
+  "concepts": [
+    {"term": "Zelfonderzoek", "meaning": "Eerlijk kijken naar wat je deed en dacht", "example": "Ik onderbrak iemand opnieuw."},
+    {"term": "Vooruitgang", "meaning": "Een patroon eerder herkennen en bijsturen", "example": "Ik merk het nu tijdens het gesprek."},
+    {"term": "Deugd", "meaning": "Goed oordelen en handelen in de situatie", "example": "Ik laat de ander uitspreken."}
+  ],
+  "modernExample": {
+    "situation": "Je merkt op nieuwjaarsdag dat je weer gehaast reageert op een bericht.",
+    "automatic": "Je denkt: ik ben blijkbaar niets veranderd, en geeft het op.",
+    "stoic": "Je noemt het patroon zonder drama en schrijft een rustiger antwoord."
+  },
+  "explain": "Seneca schrijft aan Lucilius dat hij zichzelf ziet veranderen. Zijn bewijs is verrassend bescheiden: hij herkent fouten die hem vroeger ontgingen. In de Stoa begint verbetering bij zo'n helder oordeel; daarna moet een betere daad volgen. Dat is een bruikbaarder begin van het jaar dan jezelf foutloos verklaren.",
+  "exercise": "Noteer één terugkerende reactie die je vandaag opmerkt en kies één kleine correctie voor de volgende keer.",
+  "reflection": "Welke fout zie ik nu eerder dan een jaar geleden?",
+  "remember": "Een opgemerkte fout is een opening voor een betere keuze.",
+  "knowledgeAnchor": {
+    "name": "Seneca",
+    "concept": "Morele vooruitgang door zelfonderzoek",
+    "sentence": "Zie de fout, zie de groei."
+  }
+}
